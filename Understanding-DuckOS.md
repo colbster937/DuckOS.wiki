@@ -1,1 +1,0 @@
-# In-depth information about how DuckOS functions.
