@@ -25,3 +25,7 @@ If you're new to DuckOS development, we recommend you start with the following r
 * **Creating Applications**: Learn how to build fluid applications that run on DuckOS.
 * **System calls**: Explore the available system calls for interacting with DuckOS functionalities.
 * **Graphics and User Interface**: Explore DuckOS's theme and follow it to match with the main theme.
+
+--- 
+
+### That's it! Hope you have fun exploring the features DuckOS has to offer!
