@@ -38,7 +38,8 @@ Developers can use the `showNotification` function to display custom notificatio
 // Example usage:
 setTimeout(function() {
   showNotification("Welcome to DuckOS v6", "Feel free to explore the latest UI and all the exciting new features!");
-}, 4500);```
+}, 4500);
+```
 
-🎉 Conclusion
+## 🎉 Conclusion
 The notifications module enhances user interaction by providing real-time feedback and important information. Developers can customize notifications and use them to inform users about system events, updates, or any other relevant information. The notification history feature allows users to review past notifications for reference.
