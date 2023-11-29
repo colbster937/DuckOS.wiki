@@ -31,4 +31,4 @@ If you're new to DuckOS development, we recommend you start with the following r
 
 ### 🎉 That's it! Hope you have fun exploring the features DuckOS has to offer!
 
-## Note that the DuckOS **documentation** is partly written by artificial intelligence. 
+Note that the DuckOS **documentation** is partly written by artificial intelligence. 
